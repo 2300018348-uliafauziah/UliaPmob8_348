@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "439290297872",
+    "firebase_url": "https://prak8348-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "prak8348",
+    "storage_bucket": "prak8348.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:439290297872:android:f4ebc3da9acc8cc6a99495",
+        "android_client_info": {
+          "package_name": "com.bvr.prak8_350"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA16fXDzXYbiPxzvZoW5UiEYfkE7QUQmyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:439290297872:android:e5f18956423bbfdfa99495",
+        "android_client_info": {
+          "package_name": "com.raeki.uliapmob8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA16fXDzXYbiPxzvZoW5UiEYfkE7QUQmyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
